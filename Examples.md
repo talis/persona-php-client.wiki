@@ -1,4 +1,4 @@
-### Dynamically register application
+### [Dynamically register application](#registerApp)
 ```php
 <?php
 require_once('./conf/config.inc.php');
