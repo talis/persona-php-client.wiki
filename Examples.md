@@ -1,4 +1,5 @@
 ### [Dynamically register application](#registerApp)
+The following example is lifted from DC, but the `registerApp` method can be re-used.
 ```php
 <?php
 require_once('./conf/config.inc.php');
@@ -22,8 +23,10 @@ function registerApp($token)
             'content' => $data,
         )
     ));
+
     return file_get_contents($url, false, $context);
 }
+
 $persona = new Persona();
 $tokenClient = $persona->getTokenClient();
 $token = $tokenClient->obtainNewToken(
